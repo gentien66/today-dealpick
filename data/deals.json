@@ -1,7 +1,7 @@
 {
   "site": "오늘의 특가픽",
   "partner_disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-  "updated_at": "2026-12-04T12:03:30+09:00",
+  "updated_at": "2026-12-05T08:39:02+09:00",
   "update_note": "매일 오전 7시 자동 갱신",
   "is_sample": false,
   "notice": "",
@@ -25,93 +25,76 @@
   ],
   "deals": [
     {
-      "id": "digital-2026-12-04-01",
-      "category": "digital",
-      "title": "한일의료기 탄소열선 고급 전기요 HL-D205(25), M (100x180cm)",
-      "summary": [
-        "정가 79,500원에서 28,900원까지 내려온 가격",
-        "탄소열선 전기요, 100x180cm 1인용 사이즈",
-        "이불 밑에 깔아 쓰는 겨울 침구용"
-      ],
-      "price": 28900,
-      "original_price": 79500,
-      "discount_rate": 64,
-      "link": "https://link.coupang.com/a/jckjsHZBzo",
-      "sample": false
-    },
-    {
-      "id": "digital-2026-12-04-02",
-      "category": "digital",
-      "title": "홈플래닛 초음파 가습기 4L, RD210 (화이트)",
-      "summary": [
-        "4L 대용량이라 밤새 켜 둬도 물 보충이 적음",
-        "초음파 방식이라 소리·발열 부담이 적은 편",
-        "정가 49,500원 → 23,690원 (52%)"
-      ],
-      "price": 23690,
-      "original_price": 49500,
-      "discount_rate": 52,
-      "link": "https://link.coupang.com/a/jcklwrXuzA",
-      "sample": false
-    },
-    {
-      "id": "living-2026-12-04-01",
+      "id": "living-2026-12-05-01",
       "category": "living",
-      "title": "테팔 티타늄 1X 액티쿡 프라이팬 28cm",
+      "title": "발열깔창 온열깔창 USB 전원 연결형 온도 조절기 포함 겨울 신발용 1세트",
       "summary": [
-        "테팔 티타늄 1X 코팅 28cm 한 개 사이즈",
-        "정가 77,300원에서 61% 내려 29,900원",
-        "1~2인 가구 기본 팬으로 쓰기 좋은 크기"
+        "정가 73,000원 → 3,500원 (95%), 골드박스 한정",
+        "USB 전원 연결형 온열 깔창 1세트, 온도 조절기 포함",
+        "겨울 야외 작업·등산·통학용 신발 안쪽 보온용"
       ],
-      "price": 29900,
-      "original_price": 77300,
-      "discount_rate": 61,
-      "link": "https://link.coupang.com/a/jcknig7868",
+      "price": 3500,
+      "original_price": 73000,
+      "discount_rate": 95,
+      "link": "https://link.coupang.com/a/jdKIHmkzlI",
       "sample": false
     },
     {
-      "id": "living-2026-12-04-02",
+      "id": "living-2026-12-05-02",
       "category": "living",
-      "title": "쟈니베어 군인핫팩 특대형 180g, 30개",
+      "title": "코멧 포켓형 손난로 핫팩 150g, 30개",
       "summary": [
-        "180g 대형 핫팩 30개입, 개당 373원꼴",
-        "정가 25,140원에서 11,180원으로 내려온 가격",
-        "출퇴근·군 복무·캠핑용으로 대량 구매하기 좋음"
-      ],
-      "price": 11180,
-      "original_price": 25140,
-      "discount_rate": 56,
-      "link": "https://link.coupang.com/a/jckot4PXS9",
-      "sample": false
-    },
-    {
-      "id": "food-2026-12-04-01",
-      "category": "food",
-      "title": "쿠팡 베이직 천연펄프 3겹 롤 화장지, 30m 30개입",
-      "summary": [
-        "3겹 30m 롤 30개입, 롤 하나당 366원꼴",
-        "정가 18,900원 → 10,990원",
-        "쿠팡 베이직 자체 브랜드라 재구매용으로 무난"
+        "150g 30개입, 개당 366원꼴",
+        "정가 14,990원 → 10,990원 (26%)",
+        "출퇴근·군 복무·캠핑용으로 대량 구매하기 좋은 구성"
       ],
       "price": 10990,
-      "original_price": 18900,
-      "discount_rate": 42,
-      "link": "https://link.coupang.com/a/jckpkQ4HiS",
+      "original_price": 14990,
+      "discount_rate": 27,
+      "link": "https://link.coupang.com/a/jdKHhaK5S0",
       "sample": false
     },
     {
-      "id": "food-2026-12-04-02",
+      "id": "food-2026-12-05-01",
       "category": "food",
-      "title": "델몬트 필리핀 바나나, 1.4kg 내외",
+      "title": "코멧 코지 파우더 도톰한 3겹 화장지 30m, 30롤, 1개",
       "summary": [
-        "1.4kg 한 송이 2,770원, 정가 대비 35% 할인",
-        "로켓프레시로 배송되는 신선식품",
-        "장 볼 때 같이 담기 좋은 가격"
+        "3겹 30m 30롤, 롤당 358원꼴",
+        "정가 15,000원 → 10,730원 (28%)",
+        "27m 30롤 제품과 값이 비슷하면 30m 쪽이 m당 더 쌈"
       ],
-      "price": 2770,
-      "original_price": 4270,
-      "discount_rate": 35,
-      "link": "https://link.coupang.com/a/jckqsOD70K",
+      "price": 10730,
+      "original_price": 15000,
+      "discount_rate": 28,
+      "link": "https://link.coupang.com/a/jdKFFXMryS",
+      "sample": false
+    },
+    {
+      "id": "food-2026-12-05-02",
+      "category": "food",
+      "title": "제주 삼다수, 500ml, 40개",
+      "summary": [
+        "500ml 40병 10,550원, 병당 264원",
+        "같은 500ml 40병 최저가권(7,400원대)보다 병당 약 80원 높은 가격",
+        "이름값 있는 생수를 40병 묶음으로 살 때 비교 기준"
+      ],
+      "price": 10550,
+      "link": "https://link.coupang.com/a/jdKD2jmH00",
+      "sample": false
+    },
+    {
+      "id": "digital-2026-12-05-01",
+      "category": "digital",
+      "title": "NICESUN 대용량 스마트 가습기 UV 살균 자동 습도 조절 2 in 1 디퓨저 겸용 8L, 화이트, H10",
+      "summary": [
+        "8L 대용량, UV 살균 + 자동 습도 조절",
+        "정가 269,900원 → 66,400원 (75%), 골드박스 한정",
+        "디퓨저 겸용 2 in 1, 겨울 건조한 방에 물 보충 횟수를 줄이는 구성"
+      ],
+      "price": 66400,
+      "original_price": 269900,
+      "discount_rate": 75,
+      "link": "https://link.coupang.com/a/jdKJJfPSO4",
       "sample": false
     }
   ]
