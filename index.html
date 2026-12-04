@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>오늘의 특가픽 — 매일 골라 담는 가성비템</title>
+<meta name="description" content="생활·주방, 가전·디지털, 식품·생필품에서 매일 쓸 만한 특가만 골라 소개하는 큐레이션 페이지입니다." />
+<meta name="theme-color" content="#ffffff" />
+<meta property="og:title" content="오늘의 특가픽" />
+<meta property="og:description" content="매일 아침, 살 만한 것만 골랐습니다. 생활·주방 / 가전·디지털 / 식품·생필품." />
+<meta property="og:type" content="website" />
+<meta name="robots" content="index, follow" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff4d2d'/%3E%3Cpath d='M28 32h6l9 34h30l8-26H40' stroke='%23fff' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='46' cy='77' r='6' fill='%23fff'/%3E%3Ccircle cx='70' cy='77' r='6' fill='%23fff'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+<!-- ===================================================================
+     쿠팡 파트너스 대가성 문구 — 페이지 최상단 첫 줄, 스크롤해도 고정
+     =================================================================== -->
+<div class="disclosure" id="partnerDisclosure" role="note">
+  이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+</div>
+
+<div class="page">
+
+  <header class="hero">
+    <div class="hero-head">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 100 100" width="26" height="26"><rect width="100" height="100" rx="24" fill="currentColor"/><path d="M28 32h6l9 34h30l8-26H40" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="77" r="6" fill="#fff"/><circle cx="70" cy="77" r="6" fill="#fff"/></svg>
+      </span>
+      <div class="hero-text">
+        <h1>오늘의 특가픽</h1>
+        <p class="tagline">매일 아침, 살 만한 것만 골랐습니다</p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <span id="updatedAt" class="meta-item">불러오는 중…</span>
+      <span class="meta-dot" aria-hidden="true">·</span>
+      <span id="weeklyNote" class="meta-item">매일 오전 갱신</span>
+    </div>
+  </header>
+
+  <!-- 카테고리 필터 -->
+  <nav class="filter-bar" aria-label="카테고리 필터">
+    <div class="filter-scroll" id="filters" role="tablist"></div>
+  </nav>
+
+  <main class="content">
+    <!-- 샘플/안내 배너 -->
+    <div class="notice" id="notice" hidden>
+      <span class="notice-ico" aria-hidden="true">i</span>
+      <p id="noticeText"></p>
+    </div>
+
+    <div class="list-head">
+      <h2 id="listTitle">전체 특가</h2>
+      <span class="count" id="count" aria-live="polite"></span>
+    </div>
+
+    <!-- 카드 목록 -->
+    <section class="deal-grid" id="dealList" aria-label="특가 목록"></section>
+
+    <!-- 로딩 스켈레톤 -->
+    <section class="deal-grid" id="skeleton" aria-hidden="true">
+      <div class="sk-card"><div class="sk-line w40"></div><div class="sk-line w80"></div><div class="sk-line w90"></div><div class="sk-line w60"></div><div class="sk-btn"></div></div>
+      <div class="sk-card"><div class="sk-line w40"></div><div class="sk-line w80"></div><div class="sk-line w90"></div><div class="sk-line w60"></div><div class="sk-btn"></div></div>
+      <div class="sk-card"><div class="sk-line w40"></div><div class="sk-line w80"></div><div class="sk-line w90"></div><div class="sk-line w60"></div><div class="sk-btn"></div></div>
+    </section>
+
+    <!-- 비어 있음 / 오류 -->
+    <div class="empty" id="emptyState" hidden>
+      <div class="empty-ico" aria-hidden="true">🗂️</div>
+      <p class="empty-title" id="emptyTitle">아직 이 카테고리에 담긴 특가가 없습니다</p>
+      <p class="empty-sub" id="emptySub">다른 카테고리를 눌러 보시거나, 내일 아침 다시 들러 주세요.</p>
+      <button class="ghost-btn" id="retryBtn" type="button" hidden>다시 불러오기</button>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <p class="foot-disclosure">
+      이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </p>
+    <p class="foot-note">
+      상품 가격·재고·혜택은 쿠팡에서 실시간으로 바뀔 수 있습니다. 결제 전 쿠팡 상품 페이지에서 최종 가격을 확인해 주세요.
+    </p>
+    <p class="foot-copy">© 2026 오늘의 특가픽</p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
