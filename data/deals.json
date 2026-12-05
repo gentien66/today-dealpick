@@ -1,7 +1,7 @@
 {
   "site": "오늘의 특가픽",
   "partner_disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-  "updated_at": "2026-12-05T08:39:02+09:00",
+  "updated_at": "2026-12-06T08:35:28+09:00",
   "update_note": "매일 오전 7시 자동 갱신",
   "is_sample": false,
   "notice": "",
@@ -25,76 +25,48 @@
   ],
   "deals": [
     {
-      "id": "living-2026-12-05-01",
+      "id": "living-2026-12-06-01",
       "category": "living",
-      "title": "발열깔창 온열깔창 USB 전원 연결형 온도 조절기 포함 겨울 신발용 1세트",
+      "title": "맘스럽 스윗코튼 액체세제 2.5L x 4개 고농축 (총 10L)",
       "summary": [
-        "정가 73,000원 → 3,500원 (95%), 골드박스 한정",
-        "USB 전원 연결형 온열 깔창 1세트, 온도 조절기 포함",
-        "겨울 야외 작업·등산·통학용 신발 안쪽 보온용"
+        "정가 13,900원 → 6,990원 (49%)",
+        "총 10L, L당 699원 — 오늘 랭킹 상위 60개 중 최저 단가",
+        "고농축이라 1회 25~30ml면 충분, 10L로 약 330~400회 세탁"
       ],
-      "price": 3500,
-      "original_price": 73000,
-      "discount_rate": 95,
-      "link": "https://link.coupang.com/a/jdKIHmkzlI",
+      "price": 6990,
+      "original_price": 13900,
+      "discount_rate": 49,
+      "link": "https://link.coupang.com/a/jfpkaIiTsr",
       "sample": false
     },
     {
-      "id": "living-2026-12-05-02",
+      "id": "living-2026-12-06-02",
       "category": "living",
-      "title": "코멧 포켓형 손난로 핫팩 150g, 30개",
+      "title": "리퀴드 실내건조 중성 세탁 액체세제 2.5L x 4개 (총 10L)",
       "summary": [
-        "150g 30개입, 개당 366원꼴",
-        "정가 14,990원 → 10,990원 (26%)",
-        "출퇴근·군 복무·캠핑용으로 대량 구매하기 좋은 구성"
+        "정가 12,040원 → 7,780원 (35%)",
+        "총 10L, L당 778원",
+        "실내건조용 중성 세제라 겨울철 빨래 냄새·주름 부담이 적은 편"
       ],
-      "price": 10990,
-      "original_price": 14990,
-      "discount_rate": 27,
-      "link": "https://link.coupang.com/a/jdKHhaK5S0",
+      "price": 7780,
+      "original_price": 12040,
+      "discount_rate": 35,
+      "link": "https://link.coupang.com/a/jfpoybG4qW",
       "sample": false
     },
     {
-      "id": "food-2026-12-05-01",
-      "category": "food",
-      "title": "코멧 코지 파우더 도톰한 3겹 화장지 30m, 30롤, 1개",
+      "id": "living-2026-12-06-03",
+      "category": "living",
+      "title": "클린드롭 딥 클린 초고농축 캡슐세제 150개입",
       "summary": [
-        "3겹 30m 30롤, 롤당 358원꼴",
-        "정가 15,000원 → 10,730원 (28%)",
-        "27m 30롤 제품과 값이 비슷하면 30m 쪽이 m당 더 쌈"
+        "정가 40,000원 → 7,400원 (81%)",
+        "150개입, 1회 1개꼴 — 1회 세탁당 49원",
+        "계량이 필요 없어 과다 사용이 없고 보관이 간단한 구성"
       ],
-      "price": 10730,
-      "original_price": 15000,
-      "discount_rate": 28,
-      "link": "https://link.coupang.com/a/jdKFFXMryS",
-      "sample": false
-    },
-    {
-      "id": "food-2026-12-05-02",
-      "category": "food",
-      "title": "제주 삼다수, 500ml, 40개",
-      "summary": [
-        "500ml 40병 10,550원, 병당 264원",
-        "같은 500ml 40병 최저가권(7,400원대)보다 병당 약 80원 높은 가격",
-        "이름값 있는 생수를 40병 묶음으로 살 때 비교 기준"
-      ],
-      "price": 10550,
-      "link": "https://link.coupang.com/a/jdKD2jmH00",
-      "sample": false
-    },
-    {
-      "id": "digital-2026-12-05-01",
-      "category": "digital",
-      "title": "NICESUN 대용량 스마트 가습기 UV 살균 자동 습도 조절 2 in 1 디퓨저 겸용 8L, 화이트, H10",
-      "summary": [
-        "8L 대용량, UV 살균 + 자동 습도 조절",
-        "정가 269,900원 → 66,400원 (75%), 골드박스 한정",
-        "디퓨저 겸용 2 in 1, 겨울 건조한 방에 물 보충 횟수를 줄이는 구성"
-      ],
-      "price": 66400,
-      "original_price": 269900,
-      "discount_rate": 75,
-      "link": "https://link.coupang.com/a/jdKJJfPSO4",
+      "price": 7400,
+      "original_price": 40000,
+      "discount_rate": 81,
+      "link": "https://link.coupang.com/a/jfpmYAwjxA",
       "sample": false
     }
   ]
