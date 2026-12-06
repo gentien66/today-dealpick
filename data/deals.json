@@ -1,8 +1,8 @@
 {
   "site": "오늘의 특가픽",
   "partner_disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-  "updated_at": "2026-12-06T08:35:28+09:00",
-  "update_note": "매일 오전 7시 자동 갱신",
+  "updated_at": "2026-12-06T19:10:00+09:00",
+  "update_note": "매일 오전 8:30 · 오후 7시 갱신",
   "is_sample": false,
   "notice": "",
   "categories": [
@@ -25,48 +25,48 @@
   ],
   "deals": [
     {
-      "id": "living-2026-12-06-01",
+      "id": "living-2026-12-06-04",
       "category": "living",
-      "title": "맘스럽 스윗코튼 액체세제 2.5L x 4개 고농축 (총 10L)",
+      "title": "맘스럽 아토 클래식 물티슈 캡형 40g, 100매입 x 10개 (총 1,000매)",
       "summary": [
-        "정가 13,900원 → 6,990원 (49%)",
-        "총 10L, L당 699원 — 오늘 랭킹 상위 60개 중 최저 단가",
-        "고농축이라 1회 25~30ml면 충분, 10L로 약 330~400회 세탁"
+        "1,000매 5,990원 — 매당 5.99원, 오늘 랭킹 60개 중 최저 단가",
+        "평량 40g으로 얇은 편, 한 번에 두 장 쓰면 매당 12원꼴",
+        "캡형 10팩 구성이라 하나씩 뜯어 쓰기 편함"
       ],
-      "price": 6990,
-      "original_price": 13900,
-      "discount_rate": 49,
-      "link": "https://link.coupang.com/a/jfpkaIiTsr",
+      "price": 5990,
+      "original_price": 5990,
+      "discount_rate": 0,
+      "link": "https://link.coupang.com/a/jf8lkRhl1g",
       "sample": false
     },
     {
-      "id": "living-2026-12-06-02",
+      "id": "living-2026-12-06-05",
       "category": "living",
-      "title": "리퀴드 실내건조 중성 세탁 액체세제 2.5L x 4개 (총 10L)",
+      "title": "탐사 클래식 물티슈 캡형, 100매, 10개 (총 1,000매)",
       "summary": [
-        "정가 12,040원 → 7,780원 (35%)",
-        "총 10L, L당 778원",
-        "실내건조용 중성 세제라 겨울철 빨래 냄새·주름 부담이 적은 편"
+        "정가 10,400원 → 7,890원 (24%)",
+        "1,000매, 매당 7.89원",
+        "이름에 평량 표기가 없는 기본형, 팩당 790원꼴"
       ],
-      "price": 7780,
-      "original_price": 12040,
-      "discount_rate": 35,
-      "link": "https://link.coupang.com/a/jfpoybG4qW",
+      "price": 7890,
+      "original_price": 10400,
+      "discount_rate": 24,
+      "link": "https://link.coupang.com/a/jf8l2mPpUO",
       "sample": false
     },
     {
-      "id": "living-2026-12-06-03",
+      "id": "living-2026-12-06-06",
       "category": "living",
-      "title": "클린드롭 딥 클린 초고농축 캡슐세제 150개입",
+      "title": "숨 시그니처 물티슈 고평량 63g, 70매 x 10팩 (총 700매)",
       "summary": [
-        "정가 40,000원 → 7,400원 (81%)",
-        "150개입, 1회 1개꼴 — 1회 세탁당 49원",
-        "계량이 필요 없어 과다 사용이 없고 보관이 간단한 구성"
+        "정가 17,800원 → 12,090원 (32%)",
+        "700매, 매당 17.27원 — 40g 제품 매당의 약 3배",
+        "평량 63g 고평량이라 한 장으로 닦이는 편"
       ],
-      "price": 7400,
-      "original_price": 40000,
-      "discount_rate": 81,
-      "link": "https://link.coupang.com/a/jfpmYAwjxA",
+      "price": 12090,
+      "original_price": 17800,
+      "discount_rate": 32,
+      "link": "https://link.coupang.com/a/jf8mKS4iU8",
       "sample": false
     }
   ]
