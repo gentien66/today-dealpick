@@ -1,7 +1,7 @@
 {
   "site": "오늘의 특가픽",
   "partner_disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-  "updated_at": "2026-12-06T19:10:00+09:00",
+  "updated_at": "2026-12-07T19:15:00+09:00",
   "update_note": "매일 오전 8:30 · 오후 7시 갱신",
   "is_sample": false,
   "notice": "",
@@ -25,48 +25,48 @@
   ],
   "deals": [
     {
-      "id": "living-2026-12-06-04",
-      "category": "living",
-      "title": "맘스럽 아토 클래식 물티슈 캡형 40g, 100매입 x 10개 (총 1,000매)",
+      "id": "food-2026-12-07-04",
+      "category": "food",
+      "title": "트레베네치아 네스프레소 호환 캡슐커피 5종 세트, 5.5g, 100개입, 1세트",
       "summary": [
-        "1,000매 5,990원 — 매당 5.99원, 오늘 랭킹 60개 중 최저 단가",
-        "평량 40g으로 얇은 편, 한 번에 두 장 쓰면 매당 12원꼴",
-        "캡형 10팩 구성이라 하나씩 뜯어 쓰기 편함"
+        "10캡슐 10팩 = 100캡슐 38,900원, 잔당 389원",
+        "오늘 랭킹에서 쿠폰 없이 400원 아래로 내려가는 몇 안 되는 구성",
+        "리뷰 4,629개, 5.5g 알루미늄 캡슐"
       ],
-      "price": 5990,
-      "original_price": 5990,
-      "discount_rate": 0,
-      "link": "https://link.coupang.com/a/jf8lkRhl1g",
+      "price": 38900,
+      "original_price": 49900,
+      "discount_rate": 22,
+      "link": "https://link.coupang.com/a/jhNpRqE7rg",
       "sample": false
     },
     {
-      "id": "living-2026-12-06-05",
-      "category": "living",
-      "title": "탐사 클래식 물티슈 캡형, 100매, 10개 (총 1,000매)",
+      "id": "food-2026-12-07-05",
+      "category": "food",
+      "title": "돌체구스토 아메리카노 캡슐커피, 8.3g, 30개입, 1개",
       "summary": [
-        "정가 10,400원 → 7,890원 (24%)",
-        "1,000매, 매당 7.89원",
-        "이름에 평량 표기가 없는 기본형, 팩당 790원꼴"
+        "정가 18,900원 → 16,150원(쿠폰·우리카드가), 잔당 538원",
+        "리뷰 66,399개로 이 목록에서 가장 많이 팔린 축",
+        "돌체구스토 머신 쓰는 집 기준 무난한 1잔 값"
       ],
-      "price": 7890,
-      "original_price": 10400,
-      "discount_rate": 24,
-      "link": "https://link.coupang.com/a/jf8l2mPpUO",
+      "price": 16150,
+      "original_price": 18900,
+      "discount_rate": 14,
+      "link": "https://link.coupang.com/a/jhNrgDUZlQ",
       "sample": false
     },
     {
-      "id": "living-2026-12-06-06",
-      "category": "living",
-      "title": "숨 시그니처 물티슈 고평량 63g, 70매 x 10팩 (총 700매)",
+      "id": "food-2026-12-07-06",
+      "category": "food",
+      "title": "스타벅스 네스프레소 하우스블렌드 커피, 5.2g, 10개입, 5개",
       "summary": [
-        "정가 17,800원 → 12,090원 (32%)",
-        "700매, 매당 17.27원 — 40g 제품 매당의 약 3배",
-        "평량 63g 고평량이라 한 장으로 닦이는 편"
+        "10캡슐 5팩 = 50캡슐 30,590원, 잔당 612원",
+        "정가 44,950원 대비 31%, 리뷰 59,928개",
+        "이름값 붙은 축의 기준선 — 소포장은 잔당 900원대까지"
       ],
-      "price": 12090,
-      "original_price": 17800,
-      "discount_rate": 32,
-      "link": "https://link.coupang.com/a/jf8mKS4iU8",
+      "price": 30590,
+      "original_price": 44950,
+      "discount_rate": 31,
+      "link": "https://link.coupang.com/a/jhNsvWcKm4",
       "sample": false
     }
   ]
