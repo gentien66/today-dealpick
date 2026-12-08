@@ -1,7 +1,7 @@
 {
   "site": "오늘의 특가픽",
   "partner_disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-  "updated_at": "2026-12-07T19:15:00+09:00",
+  "updated_at": "2026-12-08T19:15:00+09:00",
   "update_note": "매일 오전 8:30 · 오후 7시 갱신",
   "is_sample": false,
   "notice": "",
@@ -25,48 +25,48 @@
   ],
   "deals": [
     {
-      "id": "food-2026-12-07-04",
-      "category": "food",
-      "title": "트레베네치아 네스프레소 호환 캡슐커피 5종 세트, 5.5g, 100개입, 1세트",
+      "id": "living-2026-12-08-01",
+      "category": "living",
+      "title": "모나리자 스마트 다용도 키친타올, 250매, 12개",
       "summary": [
-        "10캡슐 10팩 = 100캡슐 38,900원, 잔당 389원",
-        "오늘 랭킹에서 쿠폰 없이 400원 아래로 내려가는 몇 안 되는 구성",
-        "리뷰 4,629개, 5.5g 알루미늄 캡슐"
+        "18,900원 → 11,230원(쿠폰할인가), 3,000매라 10매당 37원",
+        "키친타월 랭킹 36개 중 10매당 단가가 가장 낮은 축",
+        "리뷰 31,810개 · 내일 새벽 도착"
       ],
-      "price": 38900,
-      "original_price": 49900,
-      "discount_rate": 22,
-      "link": "https://link.coupang.com/a/jhNpRqE7rg",
-      "sample": false
-    },
-    {
-      "id": "food-2026-12-07-05",
-      "category": "food",
-      "title": "돌체구스토 아메리카노 캡슐커피, 8.3g, 30개입, 1개",
-      "summary": [
-        "정가 18,900원 → 16,150원(쿠폰·우리카드가), 잔당 538원",
-        "리뷰 66,399개로 이 목록에서 가장 많이 팔린 축",
-        "돌체구스토 머신 쓰는 집 기준 무난한 1잔 값"
-      ],
-      "price": 16150,
+      "price": 11230,
       "original_price": 18900,
-      "discount_rate": 14,
-      "link": "https://link.coupang.com/a/jhNrgDUZlQ",
+      "discount_rate": 40,
+      "link": "https://link.coupang.com/a/jjsb8hHRL2",
       "sample": false
     },
     {
-      "id": "food-2026-12-07-06",
-      "category": "food",
-      "title": "스타벅스 네스프레소 하우스블렌드 커피, 5.2g, 10개입, 5개",
+      "id": "living-2026-12-08-02",
+      "category": "living",
+      "title": "코멧 깨끗한 천연펄프 2겹 키친타월, 150매, 8롤",
       "summary": [
-        "10캡슐 5팩 = 50캡슐 30,590원, 잔당 612원",
-        "정가 44,950원 대비 31%, 리뷰 59,928개",
-        "이름값 붙은 축의 기준선 — 소포장은 잔당 900원대까지"
+        "11,500원 → 6,990원, 1m당 27원(총 259m)",
+        "리뷰 247,869개로 이 목록에서 가장 많이 팔린 구성",
+        "롤형은 장당이 아니라 m당으로 따져야 함"
       ],
-      "price": 30590,
-      "original_price": 44950,
-      "discount_rate": 31,
-      "link": "https://link.coupang.com/a/jhNsvWcKm4",
+      "price": 6990,
+      "original_price": 11500,
+      "discount_rate": 39,
+      "link": "https://link.coupang.com/a/jjsdVPMnZY",
+      "sample": false
+    },
+    {
+      "id": "living-2026-12-08-03",
+      "category": "living",
+      "title": "잘풀리는집 맥스 다용도 천연펄프 롤키친타올, 250매, 12개",
+      "summary": [
+        "17,900원 → 12,580원(와우할인), 10매당 42원",
+        "리뷰 97,088개, 250매 대용량 12롤",
+        "같은 250매 구성 중 코디(39원)·모나리자(37원)보다 조금 높은 값"
+      ],
+      "price": 12580,
+      "original_price": 17900,
+      "discount_rate": 29,
+      "link": "https://link.coupang.com/a/jjsfsWxl8e",
       "sample": false
     }
   ]
