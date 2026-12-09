@@ -1,7 +1,7 @@
 {
   "site": "오늘의 특가픽",
   "partner_disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-  "updated_at": "2026-12-08T19:15:00+09:00",
+  "updated_at": "2026-12-09T19:20:00+09:00",
   "update_note": "매일 오전 8:30 · 오후 7시 갱신",
   "is_sample": false,
   "notice": "",
@@ -25,48 +25,48 @@
   ],
   "deals": [
     {
-      "id": "living-2026-12-08-01",
+      "id": "living-2026-12-09-01",
       "category": "living",
-      "title": "모나리자 스마트 다용도 키친타올, 250매, 12개",
+      "title": "페리오 뉴 후레쉬 플러스 치약, 150g, 24개",
       "summary": [
-        "18,900원 → 11,230원(쿠폰할인가), 3,000매라 10매당 37원",
-        "키친타월 랭킹 36개 중 10매당 단가가 가장 낮은 축",
-        "리뷰 31,810개 · 내일 새벽 도착"
+        "15,250원, 3,600g이라 100g당 424원",
+        "치약 랭킹 1페이지 33개 중 100g당 단가 최저",
+        "같은 페리오 170g 낱개(100g당 735원)보다 1.7배 저렴"
       ],
-      "price": 11230,
-      "original_price": 18900,
-      "discount_rate": 40,
-      "link": "https://link.coupang.com/a/jjsb8hHRL2",
+      "price": 15250,
+      "original_price": 15250,
+      "discount_rate": 0,
+      "link": "https://link.coupang.com/a/jk7tMaKbo4",
       "sample": false
     },
     {
-      "id": "living-2026-12-08-02",
+      "id": "living-2026-12-09-02",
       "category": "living",
-      "title": "코멧 깨끗한 천연펄프 2겹 키친타월, 150매, 8롤",
+      "title": "크리오 덴티메이트 토탈케어 치약, 150g, 12개",
       "summary": [
-        "11,500원 → 6,990원, 1m당 27원(총 259m)",
-        "리뷰 247,869개로 이 목록에서 가장 많이 팔린 구성",
-        "롤형은 장당이 아니라 m당으로 따져야 함"
+        "19,800원 → 10,170원, 1,800g이라 100g당 565원",
+        "리뷰 18,238개, 대용량 12개 구성",
+        "1,800g 기준 1만 원대에서 가장 낮은 단가 축"
       ],
-      "price": 6990,
-      "original_price": 11500,
-      "discount_rate": 39,
-      "link": "https://link.coupang.com/a/jjsdVPMnZY",
+      "price": 10170,
+      "original_price": 19800,
+      "discount_rate": 48,
+      "link": "https://link.coupang.com/a/jk7vIoXSwK",
       "sample": false
     },
     {
-      "id": "living-2026-12-08-03",
+      "id": "living-2026-12-09-03",
       "category": "living",
-      "title": "잘풀리는집 맥스 다용도 천연펄프 롤키친타올, 250매, 12개",
+      "title": "메디안 국내 제조 치석케어 화이트 치약, 120g, 6개",
       "summary": [
-        "17,900원 → 12,580원(와우할인), 10매당 42원",
-        "리뷰 97,088개, 250매 대용량 12롤",
-        "같은 250매 구성 중 코디(39원)·모나리자(37원)보다 조금 높은 값"
+        "9,840원, 720g이라 100g당 1,367원",
+        "리뷰 39,710개, 100g당 1,000원대 중반의 중간 구간",
+        "이름값 붙은 100g당 2,600원대 제품과 비교해 볼 기준선"
       ],
-      "price": 12580,
-      "original_price": 17900,
-      "discount_rate": 29,
-      "link": "https://link.coupang.com/a/jjsfsWxl8e",
+      "price": 9840,
+      "original_price": 9840,
+      "discount_rate": 0,
+      "link": "https://link.coupang.com/a/jk7ATKUBbM",
       "sample": false
     }
   ]
