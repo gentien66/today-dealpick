@@ -1,7 +1,7 @@
 {
   "site": "오늘의 특가픽",
   "partner_disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-  "updated_at": "2026-12-09T19:20:00+09:00",
+  "updated_at": "2026-12-10T19:20:00+09:00",
   "update_note": "매일 오전 8:30 · 오후 7시 갱신",
   "is_sample": false,
   "notice": "",
@@ -25,48 +25,48 @@
   ],
   "deals": [
     {
-      "id": "living-2026-12-09-01",
+      "id": "living-2026-12-10-01",
       "category": "living",
-      "title": "페리오 뉴 후레쉬 플러스 치약, 150g, 24개",
+      "title": "크로바 골드퐁 주방세제, 13L, 1개",
       "summary": [
-        "15,250원, 3,600g이라 100g당 424원",
-        "치약 랭킹 1페이지 33개 중 100g당 단가 최저",
-        "같은 페리오 170g 낱개(100g당 735원)보다 1.7배 저렴"
+        "10,750원에 13L, 100ml당 82.7원",
+        "주방세제 36건 중 100ml당 최저 단가",
+        "2위인 13L 고급형(100ml당 91.5원)보다도 10% 낮음"
       ],
-      "price": 15250,
-      "original_price": 15250,
-      "discount_rate": 0,
-      "link": "https://link.coupang.com/a/jk7tMaKbo4",
+      "price": 10750,
+      "original_price": 12000,
+      "discount_rate": 10,
+      "link": "https://link.coupang.com/a/jmMcTr9HZA",
       "sample": false
     },
     {
-      "id": "living-2026-12-09-02",
+      "id": "living-2026-12-10-02",
       "category": "living",
-      "title": "크리오 덴티메이트 토탈케어 치약, 150g, 12개",
+      "title": "허니맘 베이킹소다 대용량 주방세제 레몬향, 4L, 2개",
       "summary": [
-        "19,800원 → 10,170원, 1,800g이라 100g당 565원",
-        "리뷰 18,238개, 대용량 12개 구성",
-        "1,800g 기준 1만 원대에서 가장 낮은 단가 축"
+        "7,400원에 8L, 100ml당 92.5원",
+        "같은 8L인 살림백서 4L 2개(16,150원·201.9원)의 절반 이하",
+        "할인 1% 표기라 가격이 튀지 않는 상시 구성"
       ],
-      "price": 10170,
-      "original_price": 19800,
-      "discount_rate": 48,
-      "link": "https://link.coupang.com/a/jk7vIoXSwK",
+      "price": 7400,
+      "original_price": 7480,
+      "discount_rate": 1,
+      "link": "https://link.coupang.com/a/jmMdIRxrz2",
       "sample": false
     },
     {
-      "id": "living-2026-12-09-03",
+      "id": "living-2026-12-10-03",
       "category": "living",
-      "title": "메디안 국내 제조 치석케어 화이트 치약, 120g, 6개",
+      "title": "탐사 주방세제 리필, 1.2L, 2개",
       "summary": [
-        "9,840원, 720g이라 100g당 1,367원",
-        "리뷰 39,710개, 100g당 1,000원대 중반의 중간 구간",
-        "이름값 붙은 100g당 2,600원대 제품과 비교해 볼 기준선"
+        "4,280원에 2.4L, 100ml당 178.3원",
+        "정가 8,600원에서 50% 할인",
+        "1L 안팎 펌프 본품(100ml당 420~740원)의 3~4분의 1 단가"
       ],
-      "price": 9840,
-      "original_price": 9840,
-      "discount_rate": 0,
-      "link": "https://link.coupang.com/a/jk7ATKUBbM",
+      "price": 4280,
+      "original_price": 8600,
+      "discount_rate": 50,
+      "link": "https://link.coupang.com/a/jmMeAxIHwi",
       "sample": false
     }
   ]
